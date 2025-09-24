@@ -14,8 +14,8 @@ import Keycloak from 'keycloak-js';
 */
 let initOptions = {
   url: 'http://localhost:8080/',
-  realm: 'master',
-  clientId: 'react-client',
+  realm: 'ecmbase',
+  clientId: 'javascript-client',
 }
 
 let kc = new Keycloak(initOptions);
